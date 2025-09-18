@@ -1,0 +1,16 @@
+[package]
+name = "BadgeWallet"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule = "0x76b04358d535f776595dc69c9230a4758816c12b20e15c24b9b0ade1b36b2819"
+
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "devnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
